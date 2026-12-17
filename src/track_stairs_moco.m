@@ -4,7 +4,7 @@
 import org.opensim.modeling.*
 
 % ----- Project paths -----
-root    = 'C:\Users\mayan\Desktop\HM Simulations Project';
+root    = fullfile(fileparts(mfilename('fullpath')), '..'); % project root: repo checkout holding processed/ and models/ (edit to point at your data)
 procDir = fullfile(root,'processed');
 modelP  = fullfile(root,'models','gait2392','gait2392_simbody.osim');
 

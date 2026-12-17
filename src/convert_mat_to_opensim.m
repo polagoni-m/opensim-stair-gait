@@ -1,6 +1,6 @@
 % export_coords_from_mat_v3.m
 import org.opensim.modeling.*
-root  = 'C:\Users\mayan\Desktop\HM Simulations Project';
+root  = fullfile(fileparts(mfilename('fullpath')), '..'); % project root: repo checkout holding processed/ and models/ (edit to point at your data)
 outDir = fullfile(root,'processed'); if ~exist(outDir,'dir'); mkdir(outDir); end
 addpath(fullfile(getenv('USERPROFILE'),'Documents','OpenSim','4.5','Code','Matlab','Utilities'));  % for osimTableFromStruct [Utilities]
 
